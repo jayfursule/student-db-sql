@@ -1,6 +1,3 @@
-CREATE TABLE students (
-    id INT PRIMARY KEY,
-    name VARCHAR(100),
-    marks INT
-);
+ALTER TABLE students
+ADD CONSTRAINT check_marks CHECK (marks >= 0);
 
